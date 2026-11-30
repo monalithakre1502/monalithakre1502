@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Monali Thakre!👋
 
-<!--
-**monalithakre1502/monalithakre1502** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE (AI & ML) Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a third-year Computer Science student passionate about learning web development and building creative projects.
+
+### 👩‍💻 About Me
+- 🎓 Pursuing B.Tech in CSE (AI & ML)
+- 🌱 Learning Frontend and Backend Development
+- 💻 Interested in Web Development
+- 🚀 Building projects to improve my skills
+- 🎯 Looking for beginner-friendly internship opportunities
+
+### 🛠️ Skills & Technologies
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- VS Code
+
+### 📚 Currently Learning
+- JavaScript
+- Backend Development
+- React.js (Upcoming)
+
+### 🚀 My Projects
+**The Craft Corner**
+- A creative art showcase website.
+- Built using HTML, CSS and JavaScript.
+
+### 📫 Connect With Me
+- LinkedIn: Add your LinkedIn profile link here
+
+---
+
+⭐ Thanks for visiting my profile!
